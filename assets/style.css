@@ -124,3 +124,13 @@ table.m tr{background:var(--bg);border:1px solid var(--line);border-radius:12px;
 .steps{grid-template-columns:repeat(2,1fr);row-gap:14px}.chead{gap:14px}.chead .sh{width:60px;height:60px}.clubs{grid-template-columns:1fr 1fr}.cc{padding:10px;gap:9px}.cc .sh{width:30px;height:30px}.pl{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:no-preference){a,.btn,button{transition:border-color .15s,color .15s,background-color .15s}}
 @media print{.top,.bn,.ck,footer{display:none}}
+
+/* 언어 바꾸기, 유스 표시 */
+.lang{min-width:44px;height:44px;padding:0 10px;display:grid;place-items:center;border:1px solid var(--line);border-radius:10px;font-weight:700;font-size:14px;flex:none;white-space:nowrap}.lang:hover{border-color:var(--gold)}
+.yt{display:inline-block;margin-left:6px;padding:0 6px;border-radius:5px;background:#17704f;color:#fff;font-size:12px;font-weight:700;line-height:1.6;vertical-align:1px}
+.site{min-width:0}.site:before{flex:none}
+@media(max-width:1240px){.top .wrap{gap:12px}.gnav a{padding:10px 9px}}
+@media(max-width:1100px){.gnav a{padding:10px 7px;font-size:14px}.site{font-size:15px}}
+@media(max-width:520px){.top .wrap{gap:8px}.site{white-space:normal;line-height:1.25;font-size:15px;word-break:keep-all}.lang{padding:0 7px;font-size:13px}}
+@media(min-width:1001px){.site{flex:none}.top .wrap{gap:14px}.gnav a{padding:10px 9px}}
+@media(min-width:1001px) and (max-width:1100px){.top .wrap{gap:10px}.gnav a{padding:10px 6px;font-size:14px}}
